@@ -3,13 +3,13 @@
 * data-json
 
 
-###Date
+### Date
 * formatdate
 * timeago
 * utctolocal
 
 
-##Date format options
+**Date format options**
 
 * d
 * dd
