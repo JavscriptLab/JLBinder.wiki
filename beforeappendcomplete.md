@@ -14,12 +14,9 @@ For example if you need to convert your value to lower case manually
 ```
 ```javscript
 $(document).ready(function(){
-$('body').on('afterappend','.countrycode',function(e,obj){
+$('body').on('beforeappendcomplete','.outerlayer',function(e,obj){
 //e=eventd data
-//obj= your json value and key
 /// Your js statement here
-$(this).html(obj.value.toLowerCase());
-
 })
 })
 ```
