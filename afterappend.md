@@ -1,0 +1,1 @@
+* afterappend : This event will triggers after for each data-key or data-{json key}-attr or inline JLBinder selectors after the JLBinder functionality of particular cell.
