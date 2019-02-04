@@ -2,6 +2,17 @@
 
 * data-json
 
+### Events
+
+* beforeinitialize
+* beforemakerequestdata
+* afterrequest
+* beforerequest
+* beforeappendcomplete
+* afterappendcomplete
+* beforeappend
+* afterappend
+* afterappendrow
 
 ### Date
 * formatdate
@@ -34,15 +45,3 @@
 * yyyy
 * tt
 * TT
-
-### Events
-
-* beforeinitialize
-* beforemakerequestdata
-* afterrequest
-* beforerequest
-* beforeappendcomplete
-* afterappendcomplete
-* beforeappend
-* afterappend
-* afterappendrow
