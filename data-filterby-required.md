@@ -1,0 +1,2 @@
+* data-filterby-required : It must be a form or input selectors seperated by comma looks like. It have the same functionlity like data-filterby, the difference is all of the selectors given in here are required to bind data from json
+eg: data-filterby-required="#YourformId,.Textboxclass,#TextboxID,[select]"
