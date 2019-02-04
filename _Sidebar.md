@@ -1,6 +1,6 @@
 ### Data Functionalities
 
-* data-json
+* [data-json](https://github.com/JavscriptLab/JLBinder/wiki/data-json)
 
 ### Events
 
