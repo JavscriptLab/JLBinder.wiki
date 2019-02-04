@@ -1,4 +1,4 @@
-* beforeappendrow : This event will triggers before append each rows.
+* beforeappendcomplete : This event will triggers before start binding after json request.
 
 For example if you need to convert your value to lower case manually
 ```html
